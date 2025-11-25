@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú Horizontal - Throne</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo-container">
+            <div class="logo">
+                 <img src="http://throne.stonedthemes.com/wp-content/uploads/2015/08/logo.png" alt="Throne Logo">
+                    </div>
+            
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#inicio">INICIO</a></li>
+            <li><a href="#about">ABOUT</a></li>
+            <li><a href="#servicios">SERVICIOS</a></li>
+            <li><a href="#contacto">CONTACTO</a></li>
+        </ul>
+
+        <div class="language-switcher">
+            <button class="lang-btn" onclick="changeLanguage('en')">EN</button>
+            <button class="lang-btn active" onclick="changeLanguage('eus')">EUS</button>
+        </div>
+    </nav>
+
+    <script>
+        function changeLanguage(lang) {
+            const buttons = document.querySelectorAll('.lang-btn');
+            buttons.forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+            console.log('Idioma cambiado a: ' + lang.toUpperCase());
+        }
+    </script>
+</body>
+</html>
